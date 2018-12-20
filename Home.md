@@ -1,7 +1,7 @@
 **Introduction**:
 This project is about adding Image Functionality to an ASP.NET MVC 5 View as we usually do with PictureBox In Windows Forms Application.
 
-Screen shot below.
+Screenshot below.
 
 _**Version 2.0.0**_
 
