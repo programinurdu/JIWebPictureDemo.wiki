@@ -3,6 +3,10 @@ This project is about adding Image Functionality to an ASP.NET MVC 5 View as we 
 
 Screenshot below.
 
+**Version 3.0.0**
+
+![](https://4.bp.blogspot.com/-ax-_9CAutzk/XB_acIDaLXI/AAAAAAAADc8/xA9R6e6lHFMrVeYT9QbW86QanLrIbHs3wCLcBGAs/s1600/Capture.PNG)
+
 _**Version 2.0.0**_
 
 ![](https://1.bp.blogspot.com/-dFp4zzHnStU/XBtxSkx5C8I/AAAAAAAADcY/DqE2dgT2Xq08ugAFFs8hh9hp5CSlKkvWwCLcBGAs/s1600/Capture.PNG)
